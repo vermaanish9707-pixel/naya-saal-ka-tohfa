@@ -358,8 +358,7 @@
 
     .shagun {
       position: relative;
-      width: 100%;
-      max-width: 420px;
+      width: min(420px, calc(100vw - 32px));
       margin: 0 auto 20px;
       border-radius: 12px;
       overflow: hidden;
@@ -368,8 +367,8 @@
       animation: slide 1s cubic-bezier(.2, 1.2, .4, 1) both;
       cursor: pointer;
       display: block;
-      padding: 0;
-      background: none;
+      padding: 8px;
+      background: #fff;
       line-height: 0
     }
 
@@ -397,13 +396,12 @@
       }
     }
     .note-photo {
-      witdh:280px;
-      max-width: 80vw;
-      aspect-ratio: 2/1;
-      background-image: url("tohfa.jpg.jpeg")
-      background-size: contain;
-      background-repeat: no-respeat;
-      background-position: center;
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1571 / 768;
+      object-fit: cover;
+      border-radius: 6px
     }
   </style>
   <canvas id="fx" aria-hidden="true"></canvas>
@@ -416,7 +414,7 @@
 
 
       <button class="shagun" id="note" type="button" aria-label="Tohfe ki photo, tap karke aatishbazi dekhiye">
-        <div class="note-photo" style="display:block;width:280px;max-width:78vw;height:140px;background-image:url('tohfa.jpg.jpeg');background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+        <img class="note-photo" src="tohfa.jpg.jpeg" alt="Gift shagun note">
       </button>
       <section class="card">
         <div class="big">2027</div>
